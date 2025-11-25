@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hola 👋 soy Aaron
+🎓 Estudiante de la escuela tecnica N°1.
 
-<!--
-**Aaron-Alejandro-Rodriguez/Aaron-Alejandro-Rodriguez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌎 Buenos Aires, Esteban Echeverria.
 
-Here are some ideas to get you started:
+✉️ Email: aarontec.tarea@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interesado en la programacion
+
+## Habilidades en desarrollo:
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,java,nodejs,react,cs)](https://skillicons.dev)
+
+## Herramientas que se usar:
+[![My Skills](https://skillicons.dev/icons?i=vscode,unity)](https://skillicons.dev)
